@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
 <title id="title">Otto OS adoption and GitHub release statistics</title>
-<desc id="desc">Observed application downloads: 203, stars: 2, forks: 1. 13 daily snapshots. The bar chart shows download counts by release.</desc>
+<desc id="desc">Observed application downloads: 205, stars: 2, forks: 1. 14 daily snapshots. The bar chart shows download counts by release.</desc>
 <style><![CDATA[
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .bg{fill:#fff}.border{fill:none;stroke:#e5e7eb;stroke-width:1}.divider,.grid{stroke:#e5e7eb;stroke-width:1}
@@ -19,10 +19,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="54" y="54" class="heading" >OTTO OS</text>
 <text x="54" y="73" class="eyebrow" >OPEN-SOURCE DESKTOP SHELL / WINDOWS 11</text>
 <text x="966" y="53" class="eyebrow" text-anchor="end">GITHUB RELEASE METRICS</text>
-<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 6, 2026</text>
+<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 7, 2026</text>
 <line x1="32" y1="92" x2="968" y2="92" class="divider"/>
 <text x="36" y="125" class="eyebrow" >APPLICATION DOWNLOADS</text>
-<text x="36" y="175" class="value" >203</text>
+<text x="36" y="175" class="value" >205</text>
 <text x="389" y="125" class="eyebrow" >GITHUB STARS</text>
 <text x="389" y="175" class="value" >2</text>
 <text x="703" y="125" class="eyebrow" >FORKS</text>
@@ -36,37 +36,37 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <line x1="108" y1="422" x2="630" y2="422" class="grid"/>
 <text x="96" y="426" class="tick" text-anchor="end">0</text>
 <line x1="108" y1="386" x2="630" y2="386" class="grid"/>
-<text x="96" y="390" class="tick" text-anchor="end">51</text>
+<text x="96" y="390" class="tick" text-anchor="end">52</text>
 <line x1="108" y1="350" x2="630" y2="350" class="grid"/>
-<text x="96" y="354" class="tick" text-anchor="end">102</text>
+<text x="96" y="354" class="tick" text-anchor="end">104</text>
 <line x1="108" y1="314" x2="630" y2="314" class="grid"/>
-<text x="96" y="318" class="tick" text-anchor="end">153</text>
+<text x="96" y="318" class="tick" text-anchor="end">156</text>
 <line x1="108" y1="278" x2="630" y2="278" class="grid"/>
-<text x="96" y="282" class="tick" text-anchor="end">204</text>
-<path d="M108.00 351.41 L151.50 310.47 L195.00 301.29 L238.50 294.94 L282.00 290.71 L325.50 289.29 L369.00 289.29 L412.50 287.18 L456.00 287.18 L499.50 286.47 L543.00 282.94 L586.50 278.71 L630.00 278.71" class="trend"/>
-<circle cx="630.00" cy="278.71" r="5" class="pt"/>
+<text x="96" y="282" class="tick" text-anchor="end">208</text>
+<path d="M108.00 352.77 L148.15 312.62 L188.31 303.62 L228.46 297.38 L268.62 293.23 L308.77 291.85 L348.92 291.85 L389.08 289.77 L429.23 289.77 L469.38 289.08 L509.54 285.62 L549.69 281.46 L589.85 281.46 L630.00 280.08" class="trend"/>
+<circle cx="630.00" cy="280.08" r="5" class="pt"/>
 <text x="108" y="449" class="tick" >Nov 23, 2026</text>
-<text x="630" y="449" class="tick" text-anchor="end">Dec 6, 2026</text>
+<text x="630" y="449" class="tick" text-anchor="end">Dec 7, 2026</text>
 <text x="700" y="288" class="meta" >v1.0.0</text>
 <rect x="782" y="277" width="148" height="10" rx="5" class="barbg"/>
-<rect x="782" y="277" width="5.880794701986755" height="10" rx="5" class="bar"/>
+<rect x="782" y="277" width="5.803921568627451" height="10" rx="5" class="bar"/>
 <text x="965" y="287" class="tick" text-anchor="end">6</text>
 <text x="700" y="324" class="meta" >v1.1.0</text>
 <rect x="782" y="313" width="148" height="10" rx="5" class="barbg"/>
-<rect x="782" y="313" width="3.9205298013245033" height="10" rx="5" class="bar"/>
+<rect x="782" y="313" width="3.869281045751634" height="10" rx="5" class="bar"/>
 <text x="965" y="323" class="tick" text-anchor="end">4</text>
 <text x="700" y="360" class="meta" >v1.2.0</text>
 <rect x="782" y="349" width="148" height="10" rx="5" class="barbg"/>
-<rect x="782" y="349" width="2.9403973509933774" height="10" rx="5" class="bar"/>
+<rect x="782" y="349" width="2.9019607843137254" height="10" rx="5" class="bar"/>
 <text x="965" y="359" class="tick" text-anchor="end">3</text>
 <text x="700" y="396" class="meta" >v1.3.0</text>
 <rect x="782" y="385" width="148" height="10" rx="5" class="barbg"/>
-<rect x="782" y="385" width="38.22516556291391" height="10" rx="5" class="bar"/>
+<rect x="782" y="385" width="37.72549019607843" height="10" rx="5" class="bar"/>
 <text x="965" y="395" class="tick" text-anchor="end">39</text>
 <text x="700" y="432" class="meta" >v1.3.1</text>
 <rect x="782" y="421" width="148" height="10" rx="5" class="barbg"/>
 <rect x="782" y="421" width="148" height="10" rx="5" class="bar"/>
-<text x="965" y="431" class="tick" text-anchor="end">151</text>
+<text x="965" y="431" class="tick" text-anchor="end">153</text>
 <line x1="32" y1="465" x2="968" y2="465" class="divider"/>
 <text x="36" y="489" class="eyebrow" >SOURCE  ·  GITHUB RELEASE EXE + ZIP</text>
 <text x="966" y="489" class="tick" text-anchor="end">Installer and portable ZIP requests only; not unique users or installations.</text>
