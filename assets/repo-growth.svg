@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
 <title id="title">Otto OS adoption and GitHub release statistics</title>
-<desc id="desc">Observed application downloads: 211, stars: 2, forks: 1. 20 daily snapshots. The bar chart shows download counts by release.</desc>
+<desc id="desc">Observed application downloads: 212, stars: 2, forks: 1. 21 daily snapshots. The bar chart shows download counts by release.</desc>
 <style><![CDATA[
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .bg{fill:#fff}.border{fill:none;stroke:#e5e7eb;stroke-width:1}.divider,.grid{stroke:#e5e7eb;stroke-width:1}
@@ -19,10 +19,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="54" y="54" class="heading" >OTTO OS</text>
 <text x="54" y="73" class="eyebrow" >OPEN-SOURCE DESKTOP SHELL / WINDOWS 11</text>
 <text x="966" y="53" class="eyebrow" text-anchor="end">GITHUB RELEASE METRICS</text>
-<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 13, 2026</text>
+<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 14, 2026</text>
 <line x1="32" y1="92" x2="968" y2="92" class="divider"/>
 <text x="36" y="125" class="eyebrow" >APPLICATION DOWNLOADS</text>
-<text x="36" y="175" class="value" >211</text>
+<text x="36" y="175" class="value" >212</text>
 <text x="389" y="125" class="eyebrow" >GITHUB STARS</text>
 <text x="389" y="175" class="value" >2</text>
 <text x="703" y="125" class="eyebrow" >FORKS</text>
@@ -43,10 +43,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="96" y="318" class="tick" text-anchor="end">159</text>
 <line x1="108" y1="278" x2="630" y2="278" class="grid"/>
 <text x="96" y="282" class="tick" text-anchor="end">212</text>
-<path d="M108.00 354.08 L135.47 314.68 L162.95 305.85 L190.42 299.74 L217.89 295.66 L245.37 294.30 L272.84 294.30 L300.32 292.26 L327.79 292.26 L355.26 291.58 L382.74 288.19 L410.21 284.11 L437.68 284.11 L465.16 282.75 L492.63 282.75 L520.11 280.72 L547.58 280.04 L575.05 278.68 L602.53 278.68 L630.00 278.68" class="trend"/>
-<circle cx="630.00" cy="278.68" r="5" class="pt"/>
+<path d="M108.00 354.08 L134.10 314.68 L160.20 305.85 L186.30 299.74 L212.40 295.66 L238.50 294.30 L264.60 294.30 L290.70 292.26 L316.80 292.26 L342.90 291.58 L369.00 288.19 L395.10 284.11 L421.20 284.11 L447.30 282.75 L473.40 282.75 L499.50 280.72 L525.60 280.04 L551.70 278.68 L577.80 278.68 L603.90 278.68 L630.00 278.00" class="trend"/>
+<circle cx="630.00" cy="278.00" r="5" class="pt"/>
 <text x="108" y="449" class="tick" >Nov 23, 2026</text>
-<text x="630" y="449" class="tick" text-anchor="end">Dec 13, 2026</text>
+<text x="630" y="449" class="tick" text-anchor="end">Dec 14, 2026</text>
 <text x="700" y="288" class="meta" >v1.0.0</text>
 <rect x="782" y="277" width="148" height="10" rx="5" class="barbg"/>
 <rect x="782" y="277" width="5.620253164556962" height="10" rx="5" class="bar"/>
@@ -61,8 +61,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="965" y="359" class="tick" text-anchor="end">3</text>
 <text x="700" y="396" class="meta" >v1.3.0</text>
 <rect x="782" y="385" width="148" height="10" rx="5" class="barbg"/>
-<rect x="782" y="385" width="37.46835443037975" height="10" rx="5" class="bar"/>
-<text x="965" y="395" class="tick" text-anchor="end">40</text>
+<rect x="782" y="385" width="38.40506329113924" height="10" rx="5" class="bar"/>
+<text x="965" y="395" class="tick" text-anchor="end">41</text>
 <text x="700" y="432" class="meta" >v1.3.1</text>
 <rect x="782" y="421" width="148" height="10" rx="5" class="barbg"/>
 <rect x="782" y="421" width="148" height="10" rx="5" class="bar"/>
