@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repository": "howlil/otto-os",
-  "updatedAt": "2026-12-27T11:15:07.668Z",
+  "updatedAt": "2026-12-28T13:21:57.020Z",
   "backfilledAt": "",
   "totals": {
-    "downloads": 248,
+    "downloads": 252,
     "clones": 0
   },
   "assets": {
@@ -179,8 +179,8 @@
     "783371306": {
       "name": "howlil.OttoOS.installer.yaml",
       "release": "v1.3.1",
-      "lastSeen": 2,
-      "maximumSeen": 2,
+      "lastSeen": 3,
+      "maximumSeen": 3,
       "active": true
     },
     "783371308": {
@@ -200,8 +200,8 @@
     "783371311": {
       "name": "otto-os-1.3.1-windows-x64.zip",
       "release": "v1.3.1",
-      "lastSeen": 10,
-      "maximumSeen": 10,
+      "lastSeen": 11,
+      "maximumSeen": 11,
       "active": true
     },
     "783371313": {
@@ -214,8 +214,8 @@
     "783371321": {
       "name": "otto-os-setup-1.3.1-x64.exe",
       "release": "v1.3.1",
-      "lastSeen": 156,
-      "maximumSeen": 156,
+      "lastSeen": 158,
+      "maximumSeen": 158,
       "active": true
     }
   },
@@ -420,6 +420,12 @@
       "stars": 2,
       "forks": 1,
       "downloads": 248
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 2,
+      "forks": 1,
+      "downloads": 252
     }
   ]
 }
