@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
 <title id="title">Otto OS adoption and GitHub release statistics</title>
-<desc id="desc">Observed application downloads: 223, stars: 2, forks: 1. 34 daily snapshots. The bar chart shows download counts by release.</desc>
+<desc id="desc">Observed application downloads: 223, stars: 2, forks: 1. 35 daily snapshots. The bar chart shows download counts by release.</desc>
 <style><![CDATA[
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 .bg{fill:#fff}.border{fill:none;stroke:#e5e7eb;stroke-width:1}.divider,.grid{stroke:#e5e7eb;stroke-width:1}
@@ -19,7 +19,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="54" y="54" class="heading" >OTTO OS</text>
 <text x="54" y="73" class="eyebrow" >OPEN-SOURCE DESKTOP SHELL / WINDOWS 11</text>
 <text x="966" y="53" class="eyebrow" text-anchor="end">GITHUB RELEASE METRICS</text>
-<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 28, 2026</text>
+<text x="966" y="72" class="meta" text-anchor="end">Updated Dec 29, 2026</text>
 <line x1="32" y1="92" x2="968" y2="92" class="divider"/>
 <text x="36" y="125" class="eyebrow" >APPLICATION DOWNLOADS</text>
 <text x="36" y="175" class="value" >223</text>
@@ -43,10 +43,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <text x="96" y="318" class="tick" text-anchor="end">168</text>
 <line x1="108" y1="278" x2="630" y2="278" class="grid"/>
 <text x="96" y="282" class="tick" text-anchor="end">224</text>
-<path d="M108.00 357.71 L123.82 320.43 L139.64 312.07 L155.45 306.29 L171.27 302.43 L187.09 301.14 L202.91 301.14 L218.73 299.21 L234.55 299.21 L250.36 298.57 L266.18 295.36 L282.00 291.50 L297.82 291.50 L313.64 290.21 L329.45 290.21 L345.27 288.29 L361.09 287.64 L376.91 286.36 L392.73 286.36 L408.55 286.36 L424.36 285.71 L440.18 285.71 L456.00 285.71 L471.82 285.71 L487.64 285.71 L503.45 285.71 L519.27 285.71 L535.09 285.71 L550.91 285.71 L566.73 283.14 L582.55 282.50 L598.36 281.21 L614.18 280.57 L630.00 278.64" class="trend"/>
+<path d="M108.00 357.71 L123.35 320.43 L138.71 312.07 L154.06 306.29 L169.41 302.43 L184.76 301.14 L200.12 301.14 L215.47 299.21 L230.82 299.21 L246.18 298.57 L261.53 295.36 L276.88 291.50 L292.24 291.50 L307.59 290.21 L322.94 290.21 L338.29 288.29 L353.65 287.64 L369.00 286.36 L384.35 286.36 L399.71 286.36 L415.06 285.71 L430.41 285.71 L445.76 285.71 L461.12 285.71 L476.47 285.71 L491.82 285.71 L507.18 285.71 L522.53 285.71 L537.88 285.71 L553.24 283.14 L568.59 282.50 L583.94 281.21 L599.29 280.57 L614.65 278.64 L630.00 278.64" class="trend"/>
 <circle cx="630.00" cy="278.64" r="5" class="pt"/>
 <text x="108" y="449" class="tick" >Nov 23, 2026</text>
-<text x="630" y="449" class="tick" text-anchor="end">Dec 28, 2026</text>
+<text x="630" y="449" class="tick" text-anchor="end">Dec 29, 2026</text>
 <text x="700" y="288" class="meta" >v1.0.0</text>
 <rect x="782" y="277" width="148" height="10" rx="5" class="barbg"/>
 <rect x="782" y="277" width="5.254437869822485" height="10" rx="5" class="bar"/>
