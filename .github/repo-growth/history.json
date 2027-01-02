@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repository": "howlil/otto-os",
-  "updatedAt": "2027-01-01T12:56:45.851Z",
+  "updatedAt": "2027-01-02T11:36:19.635Z",
   "backfilledAt": "",
   "totals": {
-    "downloads": 256,
+    "downloads": 258,
     "clones": 0
   },
   "assets": {
@@ -186,8 +186,8 @@
     "783371308": {
       "name": "SHA256SUMS.txt",
       "release": "v1.3.1",
-      "lastSeen": 4,
-      "maximumSeen": 4,
+      "lastSeen": 5,
+      "maximumSeen": 5,
       "active": true
     },
     "783371310": {
@@ -200,8 +200,8 @@
     "783371311": {
       "name": "otto-os-1.3.1-windows-x64.zip",
       "release": "v1.3.1",
-      "lastSeen": 11,
-      "maximumSeen": 11,
+      "lastSeen": 12,
+      "maximumSeen": 12,
       "active": true
     },
     "783371313": {
@@ -450,6 +450,12 @@
       "stars": 2,
       "forks": 1,
       "downloads": 256
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 2,
+      "forks": 1,
+      "downloads": 258
     }
   ]
 }
